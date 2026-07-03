@@ -1,0 +1,11 @@
+# Never commit proprietary D-Link/Aoni firmware dumps or extracted filesystems
+*.bin
+*.tar
+rootfs/
+mnt/
+conf/
+mydlink/
+
+# Python
+__pycache__/
+*.pyc

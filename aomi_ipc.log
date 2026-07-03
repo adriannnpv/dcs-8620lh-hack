@@ -1,0 +1,610 @@
+# sh /mnt/mtd/aoni_ipc
+/mnt/mtd/aoni_ipc: line 1: syntax error: unexpected word (expecting ")")
+# sh /mnt/mtd/aoni_ipc.sh
+Usage: /mnt/mtd/aoni_ipc.sh start|stop)
+# sh /mnt/mtd/aoni_ipc.sh start
+start ipc service......
+/mnt/mtd/aoni_ipc exit!
+# 2000-01-01 00:23:44 info    [socket_client_init:86]client socket create success
+**********server configure success************
+2000-01-01 00:23:44 info    [socket_client_init:98]socket create connect success
+2000-01-01 00:23:44 info    [socket_client_init:106]socket_client_init success
+[COMM_SYSLOG_INIT:101] ------------------------------------>
+2000-01-01 00:23:44 info
+
+BOOT START!!!
+
+2000-01-01 00:23:44 info    =========AONI_IPC  Make On Nov 11 2022 16:35:35 V1.02.05
+2000-01-01 00:23:44 info    VERSION : V1.02.05
+2000-01-01 00:23:44 info    Load [System][SN] = [<redacted-SN>]
+2000-01-01 00:23:44 info    Load [System][TimeZone] = [0] from:/mnt/conf/SystemConfig.ini
+[monitor:39] This thread id : 366
+2000-01-01 00:23:44 info    Load [System][VideoMode] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][bFlip] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][bMirror] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][Rotate] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][IrcutEnable] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][InVol] = [100] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][OutVol] = [100] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][SirenVol] = [100] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][SirenTime] = [60] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][IrledDisable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][DevAccount] = [admin]
+2000-01-01 00:23:44 info    Load [System][DevPassWord] = [admin]
+2000-01-01 00:23:44 info    Load [System][Mac] = [xx:xx:xx:xx:xx:xx]
+2000-01-01 00:23:44 info    Load [System][Vendor] = [QW9uaQ==]
+2000-01-01 00:23:44 info    Config_Read_String_Params Vendor p_value QW9uaQ== by base64_decode() decode Aoni
+2000-01-01 00:23:44 info    After decode Load [System][Vendor] = [Aoni]
+2000-01-01 00:23:44 info    Load [System][DevModel] = [QU9OSV9JUEM=]
+2000-01-01 00:23:44 info    Config_Read_String_Params DevModel p_value QU9OSV9JUEM= by base64_decode() decode AONI_IPC
+2000-01-01 00:23:44 info    After decode Load [System][DevModel] = [AONI_IPC]
+2000-01-01 00:23:44 info    Load [System][FactoryDefault] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [System][ResetWifi] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Production][Enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Net][Dhcp] = [on]
+2000-01-01 00:23:44 info    Load [Net] config [Ipaddress] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [Ipaddress] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [Ipaddress] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Net] [Ipaddress]:[ ]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Net] [Ipaddress]:[ ]
+2000-01-01 00:23:44 info    Load [Net] config [GateWay] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [GateWay] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [GateWay] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Net] [GateWay]:[ ]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Net] [GateWay]:[ ]
+2000-01-01 00:23:44 info    Load [Net] config [NetMask] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [NetMask] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [NetMask] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Net] [NetMask]:[ ]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Net] [NetMask]:[ ]
+2000-01-01 00:23:44 info    Load [Net] config [DNSHostIP] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [DNSHostIP] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [DNSHostIP] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Net] [DNSHostIP]:[ ]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Net] [DNSHostIP]:[ ]
+2000-01-01 00:23:44 info    Load [Net] config [DNSHostIP2] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [DNSHostIP2] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [DNSHostIP2] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Net] [DNSHostIP2]:[ ]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Net] [DNSHostIP2]:[ ]
+2000-01-01 00:23:44 info    Load [Net] config [WIFI_SSID] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [WIFI_SSID] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [WIFI_SSID] from all config file error
+2000-01-01 00:23:44 info    Load [Net] config [WIFI_PWD] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Net] config [WIFI_PWD] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Net] config [WIFI_PWD] from all config file error
+2000-01-01 00:23:44 info    Load [Net][WIFI_SECURITY_TYPE] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Lux][adc_print_enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Led][led_switch] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Led][red_enable] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Led][blue_enable] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Led][green_enable] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_0] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_0] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_0] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_0]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_0]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_0] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_0] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_1] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_1] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_1] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_1]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_1]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_1] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_1] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_2] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_2] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_2] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_2]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_2]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_2] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_2] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_3] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_3] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_3] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_3]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_3]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_3] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_3] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_4] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_4] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_4] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_4]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_4]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_4] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_4] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_5] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_5] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_5] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_5]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_5]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_5] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_5] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_6] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_6] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_6] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_6]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_6]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_6] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_6] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_7] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_7] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_7] from all config file error
+2000-01-01 00:23:44 info    SystemConfig.ini Write Params [Preset] [point_name_7]:[]
+2000-01-01 00:23:44 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_7]:[]
+2000-01-01 00:23:44 info    Load [Preset][point_x_7] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset][point_y_7] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_8] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_8] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:44 info    Load [Preset] config [point_name_8] from all config file error
+2000-01-01 00:23:45 info    SystemConfig.ini Write Params [Preset] [point_name_8]:[]
+2000-01-01 00:23:45 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_8]:[]
+2000-01-01 00:23:45 info    Load [Preset][point_x_8] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset][point_y_8] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_9] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_9] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_9] from all config file error
+2000-01-01 00:23:45 info    SystemConfig.ini Write Params [Preset] [point_name_9]:[]
+2000-01-01 00:23:45 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_9]:[]
+2000-01-01 00:23:45 info    Load [Preset][point_x_9] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset][point_y_9] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_10] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_10] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_10] from all config file error
+2000-01-01 00:23:45 info    SystemConfig.ini Write Params [Preset] [point_name_10]:[]
+2000-01-01 00:23:45 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_10]:[]
+2000-01-01 00:23:45 info    Load [Preset][point_x_10] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset][point_y_10] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_11] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_11] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Preset] config [point_name_11] from all config file error
+2000-01-01 00:23:45 info    SystemConfig.ini Write Params [Preset] [point_name_11]:[]
+2000-01-01 00:23:45 info    /mnt/conf/SystemConfig.ini_backup Write Params [Preset] [point_name_11]:[]
+2000-01-01 00:23:45 info    Load [Preset][point_x_11] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Preset][point_y_11] = [-1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][Alarm_Enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][MDLevel] = [2] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][active1] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][day_flag1] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][start_time1] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][end_time1] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][active2] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][day_flag2] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][start_time2] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][end_time2] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][active3] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][day_flag3] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][start_time3] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][end_time3] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][active4] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][day_flag4] = [127] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][start_time4] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][end_time4] = [86400] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AlarmPlan][alarm_interval] = [60] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [OSD][OsdDisplayEnable] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [OSD][OsdTimeStyle] = [3] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [OSD][OsdTime12or24format] = [24] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [OSD] config [OsdDeviceName] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [OSD] config [OsdDeviceName] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [OSD] config [OsdDeviceName] from all config file error
+2000-01-01 00:23:45 info    Config_Write_Params OsdDeviceName p_value  by base64_encode() encode
+2000-01-01 00:23:45 info    SystemConfig.ini Write Params [OSD] [OsdDeviceName]:[]
+2000-01-01 00:23:45 info    /mnt/conf/SystemConfig.ini_backup Write Params [OSD] [OsdDeviceName]:[]
+no need to Ini_ModifyValue_integer
+2000-01-01 00:23:45 info    SystemConfig.ini Write Params [Time] [NtpEnable]:[1]
+no need to Ini_ModifyValue_integer
+2000-01-01 00:23:45 info    /mnt/conf/SystemConfig.ini_backup Write Params [Time] [NtpEnable]:[1]
+2000-01-01 00:23:45 info    Load [Time][NtpSrv1] = [ntp1.dlink.com]
+2000-01-01 00:23:45 info    Load [Time][DstActive] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Time][DstOffsetSeconds] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Time][DstStartTimestamp] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Time][DstStopTimestamp] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Time][SystimeDstStatus] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AudioDetect][audio_detect_enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AudioDetect][audio_record_enable] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AudioDetect][trigger_db] = [60] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [AudioDetect][audioInterval] = [60] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [HumanDetect][enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [HumanDetect][sensitivity] = [5] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [HumanDetect][human_track_enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:45 info    Load [Onvif][OnvifUser_0] = [admin]
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_0] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_0] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_0] from all config file error
+2000-01-01 00:23:45 info    Load [Mydlink][pin_code] = [<redacted-b64-pin>]
+2000-01-01 00:23:45 info    Config_Read_String_Params pin_code p_value <redacted-b64-pin> by base64_decode() decode <redacted-pin>
+2000-01-01 00:23:45 info    After decode Load [Mydlink][pin_code] = [<redacted-pin>]
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_0] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_0] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_0] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_1] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_1] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_1] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_1] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_1] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_1] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_1] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_1] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_1] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_2] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_2] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_2] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_2] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_2] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_2] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_2] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_2] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_2] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_3] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_3] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_3] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_3] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_3] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_3] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_3] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_3] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_3] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_4] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_4] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_4] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_4] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_4] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_4] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_4] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_4] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_4] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_5] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_5] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_5] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_5] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_5] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_5] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_5] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_5] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_5] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_6] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_6] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifUser_6] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_6] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_6] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifPsw_6] from all config file error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_6] error
+2000-01-01 00:23:45 info    Load [Onvif] config [OnvifLevel_6] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_6] error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_7] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_7] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_7] from all config file error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_7] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_7] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_7] from all config file error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_7] error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_7] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_7] error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_8] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_8] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_8] from all config file error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_8] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_8] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_8] from all config file error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_8] error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_8] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_8] error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_9] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_9] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifUser_9] from all config file error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_9] from file:/mnt/conf/SystemConfig.ini error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_9] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifPsw_9] from all config file error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_9] error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_9] from /mnt/conf/SystemConfig.ini_backup error
+2000-01-01 00:23:46 info    Load [Onvif] config [OnvifLevel_9] error
+2000-01-01 00:23:46 info    Load [Vehicle][enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Pet][enable] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [AIAudio][GB] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Init Mydlink default Info
+2000-01-01 00:23:46 info    [mydlink_get_dev_model:447]Dev model : DCS-8620LH
+2000-01-01 00:23:46 info    Load [Mydlink][pin_code] = [<redacted-b64-pin>]
+2000-01-01 00:23:46 info    Config_Read_String_Params pin_code p_value <redacted-b64-pin> by base64_decode() decode <redacted-pin>
+2000-01-01 00:23:46 info    After decode Load [Mydlink][pin_code] = [<redacted-pin>]
+2000-01-01 00:23:46 info    [mydlink_default_sys_info:508]pin_code = <redacted-pin>
+2000-01-01 00:23:46 info    [mydlink_default_sys_info:509]mydlink_no = 54443644
+2000-01-01 00:23:46 info    Load [Mydlink][register_st] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][oob_changed] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][oob_switch] = [0] from:/mnt/conf/SystemConfig.ini
+no need to Ini_ModifyValue_integer
+2000-01-01 00:23:46 info    SystemConfig.ini Write Params [Onvif] [OnvifDiscoveryMode]:[1]
+no need to Ini_ModifyValue_integer
+2000-01-01 00:23:46 info    /mnt/conf/SystemConfig.ini_backup Write Params [Onvif] [OnvifDiscoveryMode]:[1]
+2000-01-01 00:23:46 info    Load [Mydlink][md_sensitivity] = [70] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][md_mask] = [FFFFFFFFFFFFFFFFFFFFFFFFF]
+2000-01-01 00:23:46 info    Load [Mydlink][pirvacy_mode] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][light_status] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][flicker] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone0_x] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone0_y] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone1_x] = [40] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone1_y] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone2_x] = [40] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone2_y] = [20] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone3_x] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][mdzone3_y] = [20] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][alarm_type] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][alarm_time] = [60] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    [mydlink_default_alarm_info:783]volume = 0, type = 1, alarmtime = 60, timeout = 0
+2000-01-01 00:23:46 info    Load [Mydlink][odzone0_x] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone0_y] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone1_x] = [544] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone1_y] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone2_x] = [544] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone2_y] = [320] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone3_x] = [0] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:46 info    Load [Mydlink][odzone3_y] = [320] from:/mnt/conf/SystemConfig.ini
+stream_register ch num 3 stream num 2 max frame size 262144
+ENABLE align
+st stream init v 1.0.0
+ch type 0 ch 0 stream space 2097152 index num 2048  max frame size 524288
+g_pstream_ch[0][0].total_space:2097152
+g_pstream_ch[0][0].index_num:2048
+g_pstream_ch[0][0].max_frame_size:524288
+ch type 0 ch 1 stream space 262144 index num 1024  max frame size 3072
+g_pstream_ch[0][1].total_space:262144
+g_pstream_ch[0][1].index_num:1024
+g_pstream_ch[0][1].max_frame_size:3072
+ch type 0 ch 2 stream space 262144 index num 128  max frame size 2048
+g_pstream_ch[0][2].total_space:262144
+g_pstream_ch[0][2].index_num:128
+g_pstream_ch[0][2].max_frame_size:2048
+ch type 1 ch 0 stream space 2097152 index num 2048  max frame size 524288
+g_pstream_ch[1][0].total_space:2097152
+g_pstream_ch[1][0].index_num:2048
+g_pstream_ch[1][0].max_frame_size:524288
+ch type 1 ch 1 stream space 262144 index num 1024  max frame size 3072
+g_pstream_ch[1][1].total_space:262144
+g_pstream_ch[1][1].index_num:1024
+g_pstream_ch[1][1].max_frame_size:3072
+ch type 1 ch 2 stream space 0 index num 0  max frame size 0
+g_pstream_ch[1][2].total_space:0
+g_pstream_ch[1][2].index_num:0
+g_pstream_ch[1][2].max_frame_size:0
+init avstream ok!
+data start 0 index start 0 data_circle -3 index circle 0
+ch:2 === ch_type:0 === 0x5a7a34
+2000-01-01 00:23:46 warn    [pf_set_speaker_enable:347] disable speaker
+2000-01-01 00:23:46 info    [Common_set_speaker_state:1450]state:0
+
+[Begin]==================== TEST DEBUG ====================[Begin]
+ [Speaker] State Change:current state => switch : 0
+[ End ]====================================================[ End ]
+
+2000-01-01 00:23:46 info    Vin create success - vin[0]  width[2560]  height[1440]  fps[25]  ret[0]
+2000-01-01 00:23:46 info    Stream Channel : vi[0] -> osd[40] -> venc[50]  type[3]
+2000-01-01 00:23:47 info    rts3916 video channal create success vin[0](0) -> osd[40] -> venc[50]
+2000-01-01 00:23:47 info    Video config : 2560 * 1440 @ 25fps 2000kbps, gop = 25  enc_type = 3  bitrate_mode = 0x8
+2000-01-01 00:23:47 info    Vin create success - vin[1]  width[2560]  height[1440]  fps[20]  ret[0]
+2000-01-01 00:23:47 info    Vin[0] -> Venc[50] -> VencType[3]
+2000-01-01 00:23:47 info    Stream Channel : vi[1] -> osd[41] -> venc[20]  type[2]
+2000-01-01 00:23:47 info    rts3916 video channal create success vin[1](1) -> osd[41] -> venc[20]
+2000-01-01 00:23:47 info    Video config : 2560 * 1440 @ 20fps 1800kbps, gop = 20  enc_type = 2  bitrate_mode = 0x8
+2000-01-01 00:23:47 info    Vin create success - vin[2]  width[1280]  height[720]  fps[15]  ret[0]
+2000-01-01 00:23:47 info    Vin[1] -> Venc[20] -> VencType[2]
+2000-01-01 00:23:47 info    Create JPEG chn [30] success
+2000-01-01 00:23:47 info    Stream Channel : vi[2] -> osd[42] -> venc[30]  type[5]
+2000-01-01 00:23:47 info    rts3916 video channal create success vin[2](2) -> osd[42] -> venc[30]
+2000-01-01 00:23:47 info    Video config : 1280 * 720 @ 15fps 512kbps, gop = 15  enc_type = 5  bitrate_mode = 0x8
+2000-01-01 00:23:47 info    Vin[2] -> Venc[30] -> VencType[5]
+2000-01-01 00:23:47 info    Create OSD chn : vi[0] -> osd[40] -> size[66]
+2000-01-01 00:23:47 info    Create OSD chn : vi[1] -> osd[41] -> size[66]
+2000-01-01 00:23:47 debug   Vi chn[1] ready to use logo /mnt/mtd/font/Hmain_night.rgba8888
+2000-01-01 00:23:47 debug   Vi chn[0] ready to use logo /mnt/mtd/font/Hmain_night.rgba8888
+2000-01-01 00:23:47 info    Create OSD chn : vi[2] -> osd[42] -> size[32]
+2000-01-01 00:23:47 debug   Vi chn[2] ready to use logo /mnt/mtd/font/sub_night.rgba8888
+2000-01-01 00:23:47 info    Rts3916 create ain Chn[210] - 16000 - 16bit - 1
+2000-01-01 00:23:47 info    [4]Rts3916 audio channel no aec and resample
+2000-01-01 00:23:47 info    Rts3916 create audio channels ain[210] -> aec[0] -> resample[0]
+2000-01-01 00:23:47 info    channels:1 sampleRate:16000Hz bitWidth:16
+2000-01-01 00:23:47 info    CommHal AAC enc input size : 2048
+2000-01-01 00:23:47 info    Rts3916 create audio channels id[0] - aenc[240] - type[3]
+2000-01-01 00:23:47 info    Rts3916 create audio channels id[1] - aenc[241] - type[1]
+2000-01-01 00:23:47 info    Rts3916 aenc id[1] - chn[241] - aenc[1] - RecvStop[0]
+2000-01-01 00:23:47 info    Rts3916 aenc id[0] - chn[240] - aenc[3] - RecvStop[0]
+2000-01-01 00:23:48 info    Rts3916 create playback Chn[200] - 16000 - 16bit - 1
+2000-01-01 00:23:48 info    Rts3916 create adec channels dec[260] - dresample[0] - mixer[230] - pb[200]
+2000-01-01 00:23:48 info    CommHal Opus decoder init successfully, samplerate 16000
+2000-01-01 00:23:48 info    MD | roi = 160  90  14400
+2000-01-01 00:23:48 info    MD | sensitivity = 4
+2000-01-01 00:23:48 info    MD | train_enable = 1
+2000-01-01 00:23:48 info    MD | train_frames = 3
+2000-01-01 00:23:48 info    MD | scene_change_thd = 7200
+2000-01-01 00:23:48 info    MD | back_thd = 3
+2000-01-01 00:23:48 info    MD | learn_thd = 248
+2000-01-01 00:23:48 info    MD | forget_thd = 10
+2000-01-01 00:23:48 info    MD | nr_cc_thd = 0.000000
+2000-01-01 00:23:48 info    MD | max_ar = 1.500000
+2000-01-01 00:23:48 info    MD | min_ar = 0.050000
+2000-01-01 00:23:48 info    MD | cc_ratio = 0.300000
+pf_hal_sys_init:0
+2000-01-01 00:23:48 info    [motor_server_start:162]motor function was disable
+
+[Begin]==================== TEST DEBUG ====================[Begin]
+ [LED] State Change:current state => Bootup --> Red on
+[ End ]====================================================[ End ]
+
+2000-01-01 00:23:48 error   Please check if the SD[ 1434.996000] vipcore, dma mmap coherent to user space
+card is insert
+2000-01-01 00:23:48 error   [sdcard_mount[ 1435.008000] vipcore, user logical=6c7eb000, pyhsical address=0xb2c0000, size=0xd00000
+_on_devnode] Get SDcard device node fail
+2000-01-01 00:23:48 info    [sound_detect_server_start:171]sound detect function was enable
+2000-01-01 00:23:48 info    [Comm_WunheAiAudio_Init_GB:168]Comm_WunheAiAudio_Init_GB
+umount: can't unmount /mnt/sd_card: Invalid argument
+200[ 1435.044000] npu video memory heap base physical=0B2C0000, user logical=0x6c7eb000, kernel logical=0xab2c0000, size=0xd00000 bytes
+0-01-01 00:23:48 info    [SDcard state] : ** SDcard did not insert
+gcvip_os_init[89], open device /dev/vipcore successfully, fp: 25
+2000-01-01 00:23:48 info    [network_wifi_get_config:2831]have not found wifi cfg file
+data start 4224 index start 4 data_circle 0 index circle 0
+ch:1 === ch_type:1 === 0x6b9a64
+[RtspServer_set_loginInfo] stream_num : 2 , username : admin , password : <redacted-pin>  stream type : h265 h264 - aac
+RTSP server ip filter : 0
+2000-01-01 00:23:48 info    [network_wifi_config_thread:3824]wifi have not config,now start wifi config process
+2000-01-01 00:23:48 info    [thread_ntp_update:282]NTP update start
+RTPINFO: rtpWriterCreate: exits
+RTPINFO: rtpWriterOpen: called for name = sip=0.0.0.0,prt=554,mpath=live,ses=profile.0,vid=h265,aud=aac,ach=1,sr=16000,abps=16000,bch=1,mod=0,ums=1370,tms=8192,mip=NULL,mptv=5678,mpta=2345,mp2t=0,sto=60,user=admin,pass=<redacted-pin>,rtcp=0,sri=3000
+RTPINFO: rtpWriterOpen: Calling parse function
+
+[Begin]==================== TEST DEBUG ====================[Begin]
+ [Day/Night] State Change:current state => Day
+[ End ]====================================================[ End ]
+
+2000-01-01 00:23:48 info    [ntp_displ[ 1435.056000] npu multi-thread process thread start
+ay_server_addr:271]ntp server no 0 : ntp1.dlink.com
+RTPINFO: Create Session namely profile.0 with rtspSingleModeFlag as 0 UDP MTU size as 1370 and TCP MTU size as 8192
+!!!INFO!!! :
+ENTER :
+[ 1435.188000] npu video memory heap total free: 0xcfbf00 bytes, node used: 0x4100 bytes
+        ServerHandle = 6978920
+        SessionName = profile.0
+        MulticastIP = (null)
+        FileEndTime = 0 sec
+
+        MaxBitrate = 0
+        MinBitrate = 0
+                                                                                                  [ 1435.232000] npu    MMU is disabled
+
+        MaxFramerate = 0
+        MinFramerate = 0
+!!!INFO!!! : User added to session 6847464
+RTPINFO: rtpWriterOpen: RTSP server started on IP =0.0.0.0, port = 554
+RTPINFO: rtpWriterOpen: exits
+data start 119720 index start 14 data_circle 0 index circle 0
+ch:0 === ch_type:0 === 0x6a7e14
+data start 800 index start 1 data_circle 0 index circle 0
+ch:1 === ch_type:0 === 0x6a7c24
+!!!INFO!!! : Waiting for RTSP Client Connection on port 554
+gcvip_create_network[2221], cid=0xA5, NBG version=0x10007
+RTPINFO: rtpWriterCreate: exits
+RTPINFO: rtpWriterOpen: called for name = sip=0.0.0.0,prt=554,mpath=live,ses=profile.1,vid=h264,aud=aac,ach=1,sr=16000,abps=16000,bch=1,mod=0,ums=1370,tms=8192,mip=NULL,mptv=5679,mpta=2346,mp2t=0,sto=60,user=admin,pass=<redacted-pin>,rtcp=0,sri=10000
+RTPINFO: rtpWriterOpen: Calling parse function
+RTPINFO: Create Session namely profile.1 with rtspSingleModeFlag as 0 UDP MTU size as 1370 and TCP MTU size as 8192
+!!!INFO!!! :
+ENTER :
+        ServerHandle = 6978920
+        SessionName = profile.1
+        MulticastIP = (null)
+        FileEndTime = 0 sec
+
+        MaxBitrate = 0
+        MinBitrate = 0
+
+        MaxFramerate = 0
+        MinFramerate = 0
+!!!INFO!!! : User added to session 6981672
+RTPINFO: rtpWriterOpen: RTSP server started on IP =0.0.0.0, port = 554
+RTPINFO: rtpWriterOpen: exits
+data start 100668 index start 11 data_circle 0 index circle 0
+ch:0 === ch_type:1 === 0x6a7c74
+data start 4000 index start 5 data_circle 0 index circle 0
+ch:1 === ch_type:0 === 0x687a74
+2000-01-01 00:23:48 debug   [ONVIF][hi_onvif_init:395] hi_onvif_init
+2000-01-01 00:23:48 info    Load [Onvif][OnvifDiscoveryMode] = [1] from:/mnt/conf/SystemConfig.ini
+2000-01-01 00:23:48 info    sensitivity = 70  zone0_x=0  zone0_y=0  zone2_x=40  zone2_y=20
+
+[Begin]==================== TEST DEBUG ====================[Begin]
+ [Motion Detect] State Change:current state => swith : 1  level : 2
+[ End ]====================================================[ End ]
+
+2000-01-01 00:23:48 info    x = 4  y = 9
+RTPINFO: rtpWriterCreate: exits
+RTPINFO: rtpWriterOpen: called for name = sip=0.0.0.0,prt=554,mpath=live,ses=echoshow,vid=h264,aud=aac,ach=1,sr=16000,abps=16000,mod=0,ums=1370,tms=1400,mip=NULL,mptv=5680,mpta=2347,mp2t=0,sto=60,user=NULL,pass=NULL,rtcp=1,sri=10000
+RTPINFO: rtpWriterOpen: Calling parse function
+RTPINFO: Create Session namely echoshow with rtspSingleModeFlag as 0 UDP MTU size as 1370 and TCP MTU size as 1400
+!!!INFO!!! :
+ENTER :
+        ServerHandle = 6978920
+        SessionName = echoshow
+        MulticastIP = (null)
+        FileEndTime = 0 sec
+
+        MaxBitrate = 0
+        MinBitrate = 0
+
+        MaxFramerate = 0
+        MinFramerate = 0
+RTPINFO: rtpWriterOpen: RTSP server started on IP =0.0.0.0, port = 554
+RTPINFO: rtpWriterOpen: exits
+data start 131816 index start 15 data_circle 0 index circle 0
+ch:0 === ch_type:1 === 0x687af4
+data start 6400 index start 8 data_circle 0 index circle 0
+ch:1 === ch_type:0 === 0x6a8d7c
+Motion area :
+**********************************************
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+FF FF FF FF FF
+**********************************************
+no need to Ini_ModifyValue_integer
+2000-01-01 00:23:48 info    SystemConfig.ini Write Params [Led] [led_switch]:[1]
+no need to Ini_ModifyValue_integer
+2000-01-01 00:23:48 info    /mnt/conf/SystemConfig.ini_backup Write Params [Led] [led_switch]:[1]
+2000-01-01 00:23:48 info    mask block number : 5
+2000-01-01 00:23:48 info    2 1200
+2000-01-01 00:23:48 info    quit mask thread
+2000-01-01 00:23:48 info    mydlink_event_handle_init
+mdb server fd = 28
+!!!INFO!!! : 'H265' Stream Added Successfully
+!!!INFO!!! : 'MPEG4-GENERIC' Stream Added Successfully
+!!!INFO!!! : 'opus' Stream Added Successfully
+2000-01-01 00:23:49 debug   [mylink_netserver_init:1127] mylink_netserver_init
+!!!INFO!!! : 'H264' Stream Added Successfully
+!!!INFO!!! : 'MPEG4-GENERIC' Stream Added Successfully
+!!!INFO!!! : 'H264' Stream Added Successfully
+!!!INFO!!! : 'MPEG4-GENERIC' Stream Added Successfully
+!!!INFO!!! : 'opus' Stream Added Successfully
+hci0 Set Low Energy complete, settings: br/edr le
+2000-01-01 00:23:49 debug   Vi chn[2] ready to use logo /mnt/mtd/font/sub_day.rgba8888
+killall: mdnsd: no process killed
+2000-01-01 00:23:49 debug   Vi chn[1] ready to use logo /mnt/mtd/font/Hmain_day.rgba8888
+2000-01-01 00:23:49 debug   Vi chn[0] ready to use logo /mnt/mtd/font/Hmain_day.rgba8888
+[ 1436.220000] rtk_btusb: btusb_open start
+[ 1436.224000] rtk_btusb: btusb_open hdev->promisc ==0
+[ 1436.236000] rtk_btusb: download_patch start
+[ 1436.240000] rtk_btusb: chip type value: 0x73
+[ 1436.248000] rtk_btusb: HCI reset.
+[ 1436.268000] rtk_btusb: read_ver_rsp->lmp_subver = 0x25c3
+[ 1436.276000] rtk_btusb: read_ver_rsp->hci_rev = 0x99a
+[ 1436.280000] rtk_btusb: patch_entry->lmp_sub = 0x8822
+[ 1436.288000] rtk_btusb: Firmware already exists
+[ 1436.292000] rtk_btusb: Rtk patch end 1
+[ 1436.296000] rtk_btusb: btusb_open set HCI_RUNNING
+[ 1436.300000] rtk_btcoex: Open BTCOEX
+[ 1436.304000] rtk_btusb: btusb_open end
+[ 1436.320000] rtk_btcoex: BTCOEX hci_rev 0x099a
+[ 1436.332000] rtk_btcoex: BTCOEX lmp_subver 0x25c3
+hci0 Set Powered complete, settings: powered br/edr le
+hci0 Set Connectable complete, settings: powered br/edr le
+Set Discoverable for hci0 failed with status 0x0b (Rejected)
+2000-01-01 00:23:50 info    od mean scale: 0.000000, 0.000000, 0.000000, 255.000000
+2000-01-01 00:23:50 info    od qnt type: 1, 0, 0.003922
+2000-01-01 00:23:54 warn
+
+-------------------------level 3 stage----------------------------------
+
+
+[Begin]==================== TEST DEBUG ====================[Begin]
+ [LED] State Change:current state => Wifi Waiting configure/Connecting --> Orange flicker
+[ End ]====================================================[ End ]
+
+# ping -c 2 10.0.0.130
+PING 10.0.0.130 (10.0.0.130): 56 data bytes
+64 bytes from 10.0.0.130: seq=0 ttl=128 time=2.690 ms
+64 bytes from 10.0.0.130: seq=1 ttl=128 time=1.982 ms
+
+--- 10.0.0.130 ping statistics ---
+2 packets transmitted, 2 packets received, 0% packet loss
+round-trip min/avg/max = 1.982/2.336/2.690 ms
